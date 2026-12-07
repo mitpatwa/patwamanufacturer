@@ -1,0 +1,2 @@
+- Keep route definitions and SEO metadata in one shared route manifest for React Router, static prerendering, and sitemap generation so these systems cannot drift apart.
+- Render known routes to static HTML during production builds, then hydrate that markup in the browser so Netlify serves crawlable content without replacing the existing React experience.
